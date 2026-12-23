@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DesCafféinados: frases desmotivacionais para rir e compartilhar</title>
+  <meta name="description" content="Tire seu papelzinho e receba uma dose diária de desmotivação. Frases irônicas sobre trabalho, amor, dinheiro e vida adulta. By Vitor Caffé.">
+  <meta name="theme-color" content="#2b1a10">
+
+  <!-- Prévia no WhatsApp e redes sociais.
+       Endereços usados na prévia do link -->
+  <link rel="canonical" href="https://vitorcaffe.github.io/descaffeinados/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="DesCafféinados">
+  <meta property="og:title" content="Tire seu papelzinho. Você não vai gostar.">
+  <meta property="og:description" content="DesCafféinados: uma dose diária de desmotivação.">
+  <meta property="og:url" content="https://vitorcaffe.github.io/descaffeinados/">
+  <meta property="og:image" content="https://vitorcaffe.github.io/descaffeinados/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="alfa-slab-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="special-elite.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1 class="logo"><span class="logo-des">Des</span>Cafféinados</h1>
+    <p class="slogan">Uma dose diária de desmotivação.</p>
+  </header>
+
+  <main>
+    <section class="palco" aria-label="Papelzinho">
+      <p class="assunto" id="assunto">Assunto: qualquer decepção</p>
+
+      <div class="bilhete" id="bilhete">
+        <div class="papel">
+          <p class="selo" id="selo"></p>
+          <p class="frase" id="frase" aria-live="polite"></p>
+          <p class="assinatura">By Vitor Caffé</p>
+        </div>
+        <div class="aba aba-cima" aria-hidden="true"><span>Contém verdades</span></div>
+        <div class="aba aba-baixo" aria-hidden="true"><span>Abra por sua conta e risco</span></div>
+      </div>
+
+      <button type="button" class="botao-principal" id="tirar">Tirar meu papelzinho</button>
+
+      <div class="compartilhar" id="compartilhar" hidden>
+        <p class="compartilhar-titulo">Faça alguém sofrer junto</p>
+        <div class="linha">
+          <a class="botao" id="whatsapp" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+          <button type="button" class="botao" id="copiar">Copiar frase</button>
+        </div>
+        <div class="linha">
+          <button type="button" class="botao" data-formato="quadrado">Imagem quadrada</button>
+          <button type="button" class="botao" data-formato="stories">Imagem para Stories</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloco diario" aria-labelledby="titulo-dia">
+      <h2 id="titulo-dia">Papelzinho do dia</h2>
+      <p id="data-hoje" class="data"></p>
+      <p class="explica">Hoje todo mundo recebe a mesma má notícia.</p>
+      <button type="button" class="botao-escuro" id="do-dia">Abrir o do dia</button>
+    </section>
+
+    <section class="bloco" aria-labelledby="titulo-categorias">
+      <h2 id="titulo-categorias">Escolha onde vai doer</h2>
+      <div class="categorias" id="categorias" role="group" aria-label="Categorias"></div>
+    </section>
+
+    <!-- Espaço reservado para publicidade futura. Fica oculto nesta versão. -->
+    <aside class="anuncio" id="espaco-anuncio" hidden></aside>
+  </main>
+
+  <footer class="rodape">
+    <p>DesCafféinados, uma dose diária de desmotivação.</p>
+    <p><strong>By Vitor Caffé</strong></p>
+    <!-- Redes sociais: quando existirem, apague "hidden" e preencha os endereços. -->
+    <nav class="redes" aria-label="Redes sociais" hidden>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+    </nav>
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal-caixa">
+      <h2 id="modal-titulo">Sua imagem está pronta</h2>
+      <img id="previa" alt="Prévia da imagem com a frase">
+      <p class="dica">Se o botão não baixar, toque e segure na imagem para salvar.</p>
+      <div class="linha">
+        <a class="botao-escuro" id="baixar">Baixar imagem</a>
+        <button type="button" class="botao" id="enviar-imagem" hidden>Compartilhar imagem</button>
+      </div>
+      <button type="button" class="fechar" id="fechar">Fechar</button>
+    </div>
+  </div>
+
+  <div class="aviso" id="aviso" role="status"></div>
+  <noscript><p class="sem-js">Ative o JavaScript para tirar seu papelzinho. Até isso deu errado.</p></noscript>
+
+  <script src="frases.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
