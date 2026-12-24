@@ -15,7 +15,12 @@ window.BANCO_DE_FRASES = {
     "Ninguém pode roubar o seu brilho. Até porque ninguém localizou.",
     "A oportunidade bateu na sua porta. Você fingiu que não tinha ninguém em casa.",
     "Quem acredita sempre alcança o limite do cartão.",
-    "Sua hora vai chegar. Provavelmente enquanto você estiver no banheiro."
+    "Sua hora vai chegar. Provavelmente enquanto você estiver no banheiro.",
+    "Você está no caminho certo. O destino é que mudou de endereço.",
+    "Atrás de todo sucesso existe muito trabalho. Atrás do seu trabalho, mais trabalho.",
+    "Quando uma porta se fecha, confira se seus dedos saíram.",
+    "Celebre cada degrau. Principalmente aquele em que você tropeçou.",
+    "Você pode ser o que quiser. O prazo de inscrição é que já fechou."
   ],
   "Dinheiro": [
     "Dinheiro não traz felicidade. A falta dele entrega em domicílio.",
@@ -28,7 +33,12 @@ window.BANCO_DE_FRASES = {
     "Parcelar é permitir que o seu eu do futuro também se decepcione.",
     "A melhor hora para começar a investir foi há dez anos. A segunda melhor você vai perder agora.",
     "Cuide dos centavos, porque são tudo que você tem.",
-    "O universo conspira a seu favor. O banco conspira com mais competência."
+    "O universo conspira a seu favor. O banco conspira com mais competência.",
+    "Seu cartão não foi recusado. Ele só está impondo limites saudáveis.",
+    "Faça uma reserva de emergência. De preferência antes das três emergências deste mês.",
+    "Corte os pequenos gastos. Assim os grandes terão mais espaço.",
+    "A promoção era imperdível. O seu saldo discordou e perdeu a votação.",
+    "Dinheiro não é tudo. No seu caso, não é nem parte."
   ],
   "Trabalho": [
     "Trabalhe enquanto eles dormem. Depois descubra que eles também estão recebendo mais que você.",
@@ -41,7 +51,12 @@ window.BANCO_DE_FRASES = {
     "Essa reunião poderia ter sido um e-mail. Sua carreira, talvez um rascunho.",
     "Segunda-feira é uma nova chance de contar quanto falta para sexta.",
     "Proatividade é a arte de ganhar o trabalho dos outros sem ganhar o salário deles.",
-    "O feedback é um presente. Sem nota fiscal e sem troca."
+    "O feedback é um presente. Sem nota fiscal e sem troca.",
+    "Férias são o intervalo em que os problemas se organizam para a sua volta.",
+    "'É rapidinho' é a forma corporativa de dizer adeus, almoço.",
+    "Vista-se para o cargo que você quer. O pijama indica aposentadoria.",
+    "Sua ideia foi ótima quando o seu chefe a teve.",
+    "O home office trouxe o escritório para casa, e ele não quer ir embora."
   ],
   "Amor": [
     "Existe alguém esperando por você. Deve ser o entregador.",
@@ -54,7 +69,12 @@ window.BANCO_DE_FRASES = {
     "Há muitos peixes no mar. Você pesca na calçada.",
     "Ame como se não houvesse amanhã. Porque amanhã vem a resposta: 'kkk'.",
     "Sua alma gêmea existe. Também não sai de casa.",
-    "Quem espera sempre alcança a última mensagem: visualizada ontem."
+    "Quem espera sempre alcança a última mensagem: visualizada ontem.",
+    "Quem procura acha. Depois olha o perfil e se arrepende.",
+    "O cupido não errou a flecha. Ele nem tirou do estojo.",
+    "Não corra atrás de ninguém. Seu preparo físico não permite.",
+    "O amor é cego, mas pelo visto lê muito bem a sua biografia.",
+    "Guarde o melhor de você para a pessoa certa. Já está quase vencendo."
   ],
   "Relacionamentos": [
     "O diálogo é a base de toda relação. É assim que começam as brigas.",
@@ -67,7 +87,12 @@ window.BANCO_DE_FRASES = {
     "Casal que treina junto descobre mais um lugar para discutir.",
     "O tempo cura tudo, menos a discussão que alguém guardou para usar depois.",
     "Ceder faz parte. Perceba como é sempre a sua.",
-    "'Precisamos conversar' é a prova de que quatro segundos podem durar uma vida."
+    "'Precisamos conversar' é a prova de que quatro segundos podem durar uma vida.",
+    "Amar é dividir tudo, menos a batata que era só para experimentar.",
+    "Ouça com atenção. Vai cair na prova daqui a três anos.",
+    "Relacionamento maduro é sentir raiva em voz baixa.",
+    "Pedir desculpas é fácil. Difícil é descobrir do que se trata.",
+    "Dormir de conchinha é lindo até o braço pedir demissão."
   ],
   "Academia": [
     "O corpo alcança o que a mente acredita. A sua mente não se convenceu.",
@@ -80,7 +105,12 @@ window.BANCO_DE_FRASES = {
     "Seu abdômen está aí. Preza muito pela privacidade.",
     "Beba água. É a única meta da ficha que você consegue bater.",
     "Não compare seu corpo com o dos outros. O deles não precisa desse constrangimento.",
-    "Foco, força e fé de que o instrutor não te viu indo embora."
+    "Foco, força e fé de que o instrutor não te viu indo embora.",
+    "O primeiro passo é o mais difícil. Na esteira, os outros também.",
+    "Tire foto do treino. Alguém precisa de provas de que ele existiu.",
+    "Seu músculo mais desenvolvido é o da desculpa.",
+    "A balança não mede o seu valor. Só entrega o resto.",
+    "Hoje é dia de perna. De esticar as duas no sofá."
   ],
   "Vida adulta": [
     "Ser adulto é ficar feliz com uma esponja nova e não saber quando isso aconteceu.",
@@ -93,7 +123,12 @@ window.BANCO_DE_FRASES = {
     "Morar sozinho é descobrir que o papel higiênico nunca foi um recurso natural.",
     "Sua criança interior quer brincar. Sua coluna exterior vetou.",
     "Organize sua vida. Comece por aquela gaveta de cabos e desista ali mesmo.",
-    "O fim do mês está próximo. O do mês passado, na sua conta, ainda não acabou."
+    "O fim do mês está próximo. O do mês passado, na sua conta, ainda não acabou.",
+    "Você queria crescer. Que isso sirva de lição.",
+    "A geladeira está cheia de ingredientes e vazia de comida.",
+    "O sábado começa livre e termina em uma loja de material de construção.",
+    "Ligar para resolver é o esporte radical de quem tem mais de trinta.",
+    "Parabéns, sua cama arrumada impressionou um total de ninguém."
   ],
   "Sonhos": [
     "Nunca desista dos seus sonhos. Continue dormindo.",
@@ -106,7 +141,12 @@ window.BANCO_DE_FRASES = {
     "Aquele seu projeto continua lindo, intacto e completamente inexistente.",
     "Visualize sua casa própria. Visualizar é de graça.",
     "Acredite: tudo é possível. Para os outros, com uma frequência impressionante.",
-    "Ainda dá tempo de ser um jovem prodígio em alguma coisa. Mentira."
+    "Ainda dá tempo de ser um jovem prodígio em alguma coisa. Mentira.",
+    "Seu sonho está esperando por você. Sentado, por precaução.",
+    "Faça um plano de cinco anos. É bom ter algo para rir em 2032.",
+    "Jogue suas metas para o universo. Depois não reclame do silêncio.",
+    "Você largaria tudo para viver de arte. Tudo, no caso, é o boleto.",
+    "Sonhar não custa nada. É a única parte com orçamento aprovado."
   ],
   "Amizade": [
     "Amigo de verdade é o que confirma presença e falta com sinceridade.",
@@ -119,7 +159,12 @@ window.BANCO_DE_FRASES = {
     "Um bom amigo te avisa que é má ideia e depois segura o celular para filmar.",
     "Os verdadeiros ficam. Os outros pelo menos devolvem o que pegaram. Mentira, não devolvem.",
     "Você é o amigo engraçado. O bonito e o rico já foram escalados.",
-    "Parabéns pelo seu dia, diz o amigo que o aplicativo avisou."
+    "Parabéns pelo seu dia, diz o amigo que o aplicativo avisou.",
+    "Amizade adulta é reagir com um coração e considerar o assunto visitado.",
+    "Seu amigo pediu sinceridade. Ele não sabia o que estava fazendo.",
+    "Quem avisa amigo é. Quem diz 'eu avisei' também, infelizmente.",
+    "Todo grupo tem alguém que organiza tudo. O seu está aguardando voluntários.",
+    "Amigo não julga. Ele comenta depois, com contexto."
   ],
   "Autoestima": [
     "Acredite no seu potencial. É a única pessoa que ainda não perdeu a esperança.",
@@ -132,7 +177,12 @@ window.BANCO_DE_FRASES = {
     "Você tem luz própria. Economize, a tarifa subiu.",
     "O importante é se sentir bem. Qual é o plano B?",
     "Se ame em primeiro lugar. Alguém tem que abrir a fila, e ela está curta.",
-    "Você nasceu para brilhar. Na zona T, principalmente."
+    "Você nasceu para brilhar. Na zona T, principalmente.",
+    "Você é uma obra de arte. Daquelas que o público não entende.",
+    "Não se compare. Você pode não gostar do resultado.",
+    "Confie no seu instinto. Ele precisa de um dia de alegria.",
+    "Você tem muito a oferecer. A procura é que anda baixa.",
+    "Sua melhor versão está em desenvolvimento, sem previsão de lançamento."
   ],
   "Motivação reversa": [
     "Não deixe para amanhã o que você pode deixar para nunca.",
@@ -145,7 +195,12 @@ window.BANCO_DE_FRASES = {
     "Não sabendo que era impossível, foi lá e confirmou.",
     "Respire fundo. Pronto, essa foi a sua realização de hoje.",
     "Persista. Alguns erros só revelam todo o potencial na décima tentativa.",
-    "A luz no fim do túnel foi cortada por falta de pagamento."
+    "A luz no fim do túnel foi cortada por falta de pagamento.",
+    "Não desanime agora. Ainda há horários melhores para isso.",
+    "Um passo de cada vez, de preferência em direção à cama.",
+    "Se a vida te der limões, confira se não vieram na fatura.",
+    "Vá com medo mesmo. Volte com ele também.",
+    "Quem não arrisca não petisca. Quem arrisca nem sempre escolhe o petisco."
   ],
   "Existência": [
     "Tudo acontece por um motivo. Às vezes o motivo é você não ter lido direito.",
@@ -158,6 +213,11 @@ window.BANCO_DE_FRASES = {
     "O tempo é relativo. Na segunda passa devagar, nas férias comete um crime.",
     "Penso, logo me arrependo.",
     "A vida é um sopro. A fila do cartório é uma eternidade.",
-    "Qual é o sentido da vida? Seguindo seu histórico, o contrário do que você pegou."
+    "Qual é o sentido da vida? Seguindo seu histórico, o contrário do que você pegou.",
+    "Você está exatamente onde deveria estar. Que coisa preocupante.",
+    "A vida não vem com manual, e você também não leria.",
+    "Aproveite cada momento. Inclusive este, que não está ajudando.",
+    "Tudo passa. Menos o motorista do seu ônibus, que passa direto.",
+    "Encontre a si mesmo. Depois decida se quer ficar."
   ]
 };
