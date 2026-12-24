@@ -20,7 +20,8 @@ window.BANCO_DE_FRASES = {
     "Atrás de todo sucesso existe muito trabalho. Atrás do seu trabalho, mais trabalho.",
     "Quando uma porta se fecha, confira se seus dedos saíram.",
     "Celebre cada degrau. Principalmente aquele em que você tropeçou.",
-    "Você pode ser o que quiser. O prazo de inscrição é que já fechou."
+    "Você pode ser o que quiser. O prazo de inscrição é que já fechou.",
+    "Aprende-se com os erros. Nesse ritmo, você já era para ser doutor."
   ],
   "Dinheiro": [
     "Dinheiro não traz felicidade. A falta dele entrega em domicílio.",
@@ -128,7 +129,9 @@ window.BANCO_DE_FRASES = {
     "A geladeira está cheia de ingredientes e vazia de comida.",
     "O sábado começa livre e termina em uma loja de material de construção.",
     "Ligar para resolver é o esporte radical de quem tem mais de trinta.",
-    "Parabéns, sua cama arrumada impressionou um total de ninguém."
+    "Parabéns, sua cama arrumada impressionou um total de ninguém.",
+    "Você não está atrasado na vida. Para isso, teria que estar indo.",
+    "Calma, vai passar. O prazo, no caso."
   ],
   "Sonhos": [
     "Nunca desista dos seus sonhos. Continue dormindo.",
@@ -146,7 +149,8 @@ window.BANCO_DE_FRASES = {
     "Faça um plano de cinco anos. É bom ter algo para rir em 2032.",
     "Jogue suas metas para o universo. Depois não reclame do silêncio.",
     "Você largaria tudo para viver de arte. Tudo, no caso, é o boleto.",
-    "Sonhar não custa nada. É a única parte com orçamento aprovado."
+    "Sonhar não custa nada. É a única parte com orçamento aprovado.",
+    "Dias melhores virão. Só não disseram para quem."
   ],
   "Amizade": [
     "Amigo de verdade é o que confirma presença e falta com sinceridade.",
@@ -182,7 +186,8 @@ window.BANCO_DE_FRASES = {
     "Não se compare. Você pode não gostar do resultado.",
     "Confie no seu instinto. Ele precisa de um dia de alegria.",
     "Você tem muito a oferecer. A procura é que anda baixa.",
-    "Sua melhor versão está em desenvolvimento, sem previsão de lançamento."
+    "Sua melhor versão está em desenvolvimento, sem previsão de lançamento.",
+    "Ninguém está reparando no seu fracasso. Nem em você."
   ],
   "Motivação reversa": [
     "Não deixe para amanhã o que você pode deixar para nunca.",
@@ -200,7 +205,10 @@ window.BANCO_DE_FRASES = {
     "Um passo de cada vez, de preferência em direção à cama.",
     "Se a vida te der limões, confira se não vieram na fatura.",
     "Vá com medo mesmo. Volte com ele também.",
-    "Quem não arrisca não petisca. Quem arrisca nem sempre escolhe o petisco."
+    "Quem não arrisca não petisca. Quem arrisca nem sempre escolhe o petisco.",
+    "Acordar cedo muda a vida. Para pior, mas muda.",
+    "Não desista agora. Espere até ficar mais caro.",
+    "Se hoje deu tudo errado, descanse. Amanhã tem mais."
   ],
   "Existência": [
     "Tudo acontece por um motivo. Às vezes o motivo é você não ter lido direito.",
