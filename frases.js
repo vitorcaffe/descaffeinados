@@ -24,7 +24,6 @@ window.BANCO_DE_FRASES = {
     "Aprende-se com os erros. Nesse ritmo, você já era para ser doutor."
   ],
   "Dinheiro": [
-    "Dinheiro não traz felicidade. A falta dele entrega em domicílio.",
     "Guarde dinheiro para os imprevistos. O imprevisto é o dia 10.",
     "Seu salário é como um eclipse: raro, rápido e você não deve olhar direto.",
     "Invista em você. Retorno não garantido, como já deu para perceber.",
